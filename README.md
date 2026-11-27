@@ -292,6 +292,7 @@ Nenhum código de repositório externo foi copiado. Modelos ou pesos pré-treina
 | John Lucas | geometria e representação gráfica (coordenadas, perspectiva, camadas, mapa de calor) | `src/geometry.py`, `src/visualization/` |
 | Lucas Oliveira | interface Streamlit (fontes de entrada, parâmetros, abas, mensagens de erro) | `app.py` |
 | Pedro Henrique | métricas, avaliação, dados sintéticos e testes automatizados | `src/metrics/`, `scripts/`, `tests/` |
+| Vinicius Neres | métricas, avaliação, dados sintéticos e testes automatizados | `src/metrics/`, `scripts/`, `tests/` |
 
 Documentação, apresentação e vídeo de segurança: toda a equipe. Os commits de cada integrante
 estão no histórico do Git (`git log --author="<nome>"`).
